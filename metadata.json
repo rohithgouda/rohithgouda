@@ -1,0 +1,6 @@
+{
+  "name": "3D Molecular Structure Generator",
+  "description": "AI-powered interactive 3D molecular structure visualizer and verified chemical reference built with Three.js and PubChem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
